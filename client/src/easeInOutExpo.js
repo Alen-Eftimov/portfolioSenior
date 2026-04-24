@@ -43,10 +43,3 @@ export const handleClick = (event) => {
 export const handleScrollToTop = () => {
     smoothScroll(document.body, 2000);
 };
-
-
-export const chunkArray = (array, chunkSize) => {
-    return Array.from({ length: Math.ceil(array.length / chunkSize) }, (_, i) =>
-        array.slice(i * chunkSize, i * chunkSize + chunkSize)
-    );
-};

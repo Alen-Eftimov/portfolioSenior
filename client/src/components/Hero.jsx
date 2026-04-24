@@ -19,7 +19,6 @@ const Hero = () => {
               </a>
             </div>
           </div>
-
           <div className="col-md-6 text-right">
             <img src="assets/img/alen5.png" alt="alen-eftimov" />
           </div>

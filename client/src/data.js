@@ -216,17 +216,17 @@ export const modal = [
     },
 ]
 
-export const skills = [
-    { name: 'Html/CSS', level: 100 },
-    { name: 'React/Redux', level: 100 },
-    { name: 'MySQL', level: 100 },
-    { name: 'jQuery', level: 100 },
-    { name: 'JavaScript', level: 100 },
-    { name: 'React Native', level: 100 },
-    { name: 'Mongoose', level: 100 },
-    { name: 'Angular', level: 55 },
-    { name: 'NodeJS', level: 100 },
-    { name: 'MongoDB', level: 100 },
-    { name: 'Bootstrap', level: 100 },
-    { name: 'Vue', level: 95 },
-];
+export const toolkit = [
+    {
+      title: "Frontend Development",
+      skills: ["React", "React Native", "Vue.js 3", "Redux", "Tailwind CSS", "JavaScript (ES6+)", "TypeScript"]
+    },
+    {
+      title: "Backend & Databases",
+      skills: ["Node.js", "Express.js", "REST APIs", "Prisma ORM", "MySQL", "PostgreSQL", "MongoDB"]
+    },
+    {
+      title: "DevOps & Tools",
+      skills: ["Docker", "CI/CD & GitHub Actions", "Git & Linux", "Software Architecture", "Scalability", "Agile Methodologies"]
+    }
+  ]

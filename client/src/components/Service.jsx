@@ -9,7 +9,6 @@ const Service = () => {
       <div className="container">
         <div className="row">
           <div className="col-md-12">
-            {/* <h3>What i do</h3> */}
             <h3>Services</h3>
             <img src="assets/img/lines.svg" className="img-lines" alt="lines" />
           </div>
@@ -39,9 +38,7 @@ const Service = () => {
           </div>
           <div className="col-sm-4">
             <div className="service">
-              {/* <FiZap className="service-icon" size={40} color="#494949"/> */}
               <FiZap className="service-icon" size={40}/>
-              {/* <img src="assets/img/consultancy.svg" alt="Back End Developer" /> */}
               <h4>Performance Optimization</h4>
               <p>
                 Optimizing web applications for speed, scalability, and 

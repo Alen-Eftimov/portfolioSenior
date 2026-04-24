@@ -96,7 +96,6 @@ const Contact = () => {
             className="btn btn-fill"
             type="submit"
           >
-            {/* Hire Me <span className="glyphicon glyphicon-send"></span> */}
             Contact Me <span className="glyphicon glyphicon-send"></span>
           </button>
         </form>
